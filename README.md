@@ -5,6 +5,8 @@
 *Shidong Jin, Haoze Yu, Hongjie Gu, Daojing He, Shaojie Wang, Yuan Wang*  
 *Harbin Institute of Technology, Shenzhen · NCSE*
 
+**Paper Preprint:** [CQPO-List_Preprint.pdf](paper/CQPO-List_Preprint.pdf)
+
 ---
 
 ## Overview
@@ -31,6 +33,8 @@ scripts/
   run_eval.py     # CLI for 29-view x 18-prompt VQA evaluation
 demo/
   app.py          # Interactive local Gradio web demo (instant CPU inspector + live GPU attack/eval)
+paper/
+  CQPO-List_Preprint.pdf  # Non-anonymous preprint PDF
 tests/
   test_core.py    # Automated CPU unit tests
 ```
