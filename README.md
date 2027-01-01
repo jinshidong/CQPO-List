@@ -122,7 +122,7 @@ In accordance with our paper's Ethical Considerations and Appendix E, this repos
 | OpenAI `guided-diffusion` (`256x256_diffusion_uncond.pt`) | https://github.com/openai/guided-diffusion | MIT |
 | Salesforce LAVIS (BLIP-2 Stage-1 Q-Former) | https://github.com/salesforce/LAVIS | BSD-3-Clause |
 | M-Attack (baseline reference) | https://github.com/VILA-Lab/M-Attack | MIT |
-| V-Attack (baseline reference; excluded from redistribution) | https://github.com/Summu77/V-Attack | No explicit license file in upstream repo |
+| V-Attack (baseline reference) | https://github.com/Summu77/V-Attack | See upstream repository |
 
 ## Citation
 
